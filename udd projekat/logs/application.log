@@ -1,0 +1,346 @@
+INFO c.e.d.DdmdemoApplication : Starting DdmdemoApplication using Java 17.0.12 with PID 17252 (C:\Users\Isidora\Desktop\mas\udd\udd projekat\target\classes started by Isidora in C:\Users\Isidora\Desktop\mas\udd\udd projekat)
+INFO c.e.d.DdmdemoApplication : No active profile set, falling back to 1 default profile: "default"
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 47 ms. Found 1 Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Reactive Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.ForensicReportRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.UserRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 22 ms. Found 0 Reactive Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.indexrepository.ForensicReportIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 16 ms. Found 2 JPA repository interfaces.
+INFO o.s.c.c.s.GenericScope : BeanFactory id=cd9506ee-1118-3bc6-b577-5e5391ce4941
+INFO o.s.b.w.e.t.TomcatWebServer : Tomcat initialized with port(s): 8080 (http)
+INFO o.a.c.c.StandardService : Starting service [Tomcat]
+INFO o.a.c.c.StandardEngine : Starting Servlet engine: [Apache Tomcat/10.1.15]
+INFO o.a.c.c.C.[.[.[/] : Initializing Spring embedded WebApplicationContext
+INFO o.s.b.w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2137 ms
+ERROR o.s.b.w.e.t.TomcatStarter : Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'authTokenFilter' defined in file [C:\Users\Isidora\Desktop\mas\udd\udd projekat\target\classes\com\example\ddmdemo\security\AuthTokenFilter.class]: Unsatisfied dependency expressed through constructor parameter 1: No qualifying bean of type 'org.springframework.security.core.userdetails.UserDetailsService' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
+INFO o.a.c.c.StandardService : Stopping service [Tomcat]
+WARN o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+INFO o.s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+ERROR o.s.b.d.LoggingFailureAnalysisReporter : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Parameter 1 of constructor in com.example.ddmdemo.security.AuthTokenFilter required a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' that could not be found.
+
+
+Action:
+
+Consider defining a bean of type 'org.springframework.security.core.userdetails.UserDetailsService' in your configuration.
+
+INFO c.e.d.DdmdemoApplication : Starting DdmdemoApplication using Java 17.0.12 with PID 18212 (C:\Users\Isidora\Desktop\mas\udd\udd projekat\target\classes started by Isidora in C:\Users\Isidora\Desktop\mas\udd\udd projekat)
+INFO c.e.d.DdmdemoApplication : No active profile set, falling back to 1 default profile: "default"
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 49 ms. Found 1 Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Reactive Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.ForensicReportRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.UserRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 22 ms. Found 0 Reactive Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.indexrepository.ForensicReportIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 2 JPA repository interfaces.
+INFO o.s.c.c.s.GenericScope : BeanFactory id=119bb7c5-f6a1-3f2b-b860-a6b271291fbb
+INFO o.s.b.w.e.t.TomcatWebServer : Tomcat initialized with port(s): 8080 (http)
+INFO o.a.c.c.StandardService : Starting service [Tomcat]
+INFO o.a.c.c.StandardEngine : Starting Servlet engine: [Apache Tomcat/10.1.15]
+INFO o.a.c.c.C.[.[.[/] : Initializing Spring embedded WebApplicationContext
+INFO o.s.b.w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1865 ms
+INFO o.h.j.i.u.LogHelper : HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO o.h.Version : HHH000412: Hibernate ORM core version 6.2.13.Final
+INFO o.h.c.Environment : HHH000406: Using bytecode reflection optimizer
+INFO o.s.o.j.p.SpringPersistenceUnitInfo : No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO c.z.h.HikariDataSource : HikariPool-1 - Starting...
+INFO c.z.h.p.HikariPool : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@60ed0b9d
+INFO c.z.h.HikariDataSource : HikariPool-1 - Start completed.
+WARN o.h.o.deprecation : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+INFO o.h.e.t.j.p.i.JtaPlatformInitiator : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+WARN o.h.e.j.s.SqlExceptionHelper : SQL Warning Code: 0, SQLState: 00000
+WARN o.h.e.j.s.SqlExceptionHelper : constraint "uk_r43af9ap4edm43mmtq01oddj6" of relation "users" does not exist, skipping
+INFO o.s.o.j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+INFO a.d.p.e.PtEngine : PyTorch graph executor optimizer is enabled, this may impact your inference latency and throughput. See: https://docs.djl.ai/docs/development/inference_performance_optimization.html#graph-executor-optimization
+INFO a.d.p.e.PtEngine : Number of inter-op threads is 8
+INFO a.d.p.e.PtEngine : Number of intra-op threads is 8
+INFO a.d.u.Platform : Found matching platform from: jar:file:/C:/Users/Isidora/.m2/repository/ai/djl/huggingface/tokenizers/0.28.0/tokenizers-0.28.0.jar!/native/lib/tokenizers.properties
+WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+INFO o.s.b.a.w.s.WelcomePageHandlerMapping : Adding welcome page: class path resource [static/index.html]
+INFO o.s.s.w.DefaultSecurityFilterChain : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@3d95100f, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@27879518, org.springframework.security.web.context.SecurityContextHolderFilter@2e0d6270, org.springframework.security.web.header.HeaderWriterFilter@3220ffb, org.springframework.security.web.authentication.logout.LogoutFilter@2ff4d61b, com.example.ddmdemo.security.AuthTokenFilter@58be583e, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4676fcd9, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@5f65a6d7, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@5a004dd4, org.springframework.security.web.session.SessionManagementFilter@2287bbd1, org.springframework.security.web.access.ExceptionTranslationFilter@7a7fdc1a, org.springframework.security.web.access.intercept.AuthorizationFilter@5599f22f]
+INFO o.s.b.w.e.t.TomcatWebServer : Tomcat started on port(s): 8080 (http) with context path ''
+INFO c.e.d.DdmdemoApplication : Started DdmdemoApplication in 11.88 seconds (process running for 12.898)
+INFO o.a.c.c.C.[.[.[/] : Initializing Spring DispatcherServlet 'dispatcherServlet'
+INFO o.s.w.s.DispatcherServlet : Initializing Servlet 'dispatcherServlet'
+INFO o.s.w.s.DispatcherServlet : Completed initialization in 8 ms
+INFO o.s.o.j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+INFO c.z.h.HikariDataSource : HikariPool-1 - Shutdown initiated...
+INFO c.z.h.HikariDataSource : HikariPool-1 - Shutdown completed.
+INFO c.e.d.DdmdemoApplication : Starting DdmdemoApplication using Java 17.0.12 with PID 6804 (C:\Users\Isidora\Desktop\mas\udd\udd projekat\target\classes started by Isidora in C:\Users\Isidora\Desktop\mas\udd\udd projekat)
+INFO c.e.d.DdmdemoApplication : No active profile set, falling back to 1 default profile: "default"
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 50 ms. Found 1 Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Reactive Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.ForensicReportRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.UserRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 24 ms. Found 0 Reactive Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.indexrepository.ForensicReportIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 2 JPA repository interfaces.
+INFO o.s.c.c.s.GenericScope : BeanFactory id=119bb7c5-f6a1-3f2b-b860-a6b271291fbb
+INFO o.s.b.w.e.t.TomcatWebServer : Tomcat initialized with port(s): 8080 (http)
+INFO o.a.c.c.StandardService : Starting service [Tomcat]
+INFO o.a.c.c.StandardEngine : Starting Servlet engine: [Apache Tomcat/10.1.15]
+INFO o.a.c.c.C.[.[.[/] : Initializing Spring embedded WebApplicationContext
+INFO o.s.b.w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1925 ms
+INFO o.h.j.i.u.LogHelper : HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO o.h.Version : HHH000412: Hibernate ORM core version 6.2.13.Final
+INFO o.h.c.Environment : HHH000406: Using bytecode reflection optimizer
+INFO o.s.o.j.p.SpringPersistenceUnitInfo : No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO c.z.h.HikariDataSource : HikariPool-1 - Starting...
+INFO c.z.h.p.HikariPool : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@763b0996
+INFO c.z.h.HikariDataSource : HikariPool-1 - Start completed.
+WARN o.h.o.deprecation : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+INFO o.h.e.t.j.p.i.JtaPlatformInitiator : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO o.s.o.j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+INFO a.d.p.e.PtEngine : PyTorch graph executor optimizer is enabled, this may impact your inference latency and throughput. See: https://docs.djl.ai/docs/development/inference_performance_optimization.html#graph-executor-optimization
+INFO a.d.p.e.PtEngine : Number of inter-op threads is 8
+INFO a.d.p.e.PtEngine : Number of intra-op threads is 8
+INFO a.d.u.Platform : Found matching platform from: jar:file:/C:/Users/Isidora/.m2/repository/ai/djl/huggingface/tokenizers/0.28.0/tokenizers-0.28.0.jar!/native/lib/tokenizers.properties
+WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+INFO o.s.b.a.w.s.WelcomePageHandlerMapping : Adding welcome page: class path resource [static/index.html]
+INFO o.s.s.w.DefaultSecurityFilterChain : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@27f6854b, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@72499396, org.springframework.security.web.context.SecurityContextHolderFilter@4f1072ee, org.springframework.security.web.header.HeaderWriterFilter@644f033d, org.springframework.security.web.authentication.logout.LogoutFilter@219bad15, com.example.ddmdemo.security.AuthTokenFilter@1e34840f, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@6d398b6c, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@4fe91eed, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@65145fb7, org.springframework.security.web.session.SessionManagementFilter@678a7489, org.springframework.security.web.access.ExceptionTranslationFilter@77c7d3f4, org.springframework.security.web.access.intercept.AuthorizationFilter@14e8304b]
+INFO o.s.b.w.e.t.TomcatWebServer : Tomcat started on port(s): 8080 (http) with context path ''
+INFO c.e.d.DdmdemoApplication : Started DdmdemoApplication in 9.68 seconds (process running for 10.608)
+INFO o.a.c.c.C.[.[.[/] : Initializing Spring DispatcherServlet 'dispatcherServlet'
+INFO o.s.w.s.DispatcherServlet : Initializing Servlet 'dispatcherServlet'
+INFO o.s.w.s.DispatcherServlet : Completed initialization in 2 ms
+INFO o.s.o.j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+INFO c.z.h.HikariDataSource : HikariPool-1 - Shutdown initiated...
+INFO c.z.h.HikariDataSource : HikariPool-1 - Shutdown completed.
+INFO c.e.d.DdmdemoApplication : Starting DdmdemoApplication using Java 17.0.12 with PID 18784 (C:\Users\Isidora\Desktop\mas\udd\udd projekat\target\classes started by Isidora in C:\Users\Isidora\Desktop\mas\udd\udd projekat)
+INFO c.e.d.DdmdemoApplication : No active profile set, falling back to 1 default profile: "default"
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 1 Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Reactive Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.ForensicReportRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.UserRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 0 Reactive Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.indexrepository.ForensicReportIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 19 ms. Found 2 JPA repository interfaces.
+INFO o.s.c.c.s.GenericScope : BeanFactory id=119bb7c5-f6a1-3f2b-b860-a6b271291fbb
+INFO o.s.b.w.e.t.TomcatWebServer : Tomcat initialized with port(s): 8080 (http)
+INFO o.a.c.c.StandardService : Starting service [Tomcat]
+INFO o.a.c.c.StandardEngine : Starting Servlet engine: [Apache Tomcat/10.1.15]
+INFO o.a.c.c.C.[.[.[/] : Initializing Spring embedded WebApplicationContext
+INFO o.s.b.w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1972 ms
+INFO o.h.j.i.u.LogHelper : HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO o.h.Version : HHH000412: Hibernate ORM core version 6.2.13.Final
+INFO o.h.c.Environment : HHH000406: Using bytecode reflection optimizer
+INFO o.s.o.j.p.SpringPersistenceUnitInfo : No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO c.z.h.HikariDataSource : HikariPool-1 - Starting...
+INFO c.z.h.p.HikariPool : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7c5c20ed
+INFO c.z.h.HikariDataSource : HikariPool-1 - Start completed.
+WARN o.h.o.deprecation : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+INFO o.h.e.t.j.p.i.JtaPlatformInitiator : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO o.s.o.j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+INFO a.d.p.e.PtEngine : PyTorch graph executor optimizer is enabled, this may impact your inference latency and throughput. See: https://docs.djl.ai/docs/development/inference_performance_optimization.html#graph-executor-optimization
+INFO a.d.p.e.PtEngine : Number of inter-op threads is 8
+INFO a.d.p.e.PtEngine : Number of intra-op threads is 8
+INFO a.d.u.Platform : Found matching platform from: jar:file:/C:/Users/Isidora/.m2/repository/ai/djl/huggingface/tokenizers/0.28.0/tokenizers-0.28.0.jar!/native/lib/tokenizers.properties
+WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+INFO o.s.b.a.w.s.WelcomePageHandlerMapping : Adding welcome page: class path resource [static/index.html]
+INFO o.s.s.w.DefaultSecurityFilterChain : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@23c24c0e, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@7e729046, org.springframework.security.web.context.SecurityContextHolderFilter@1d1c5bb5, org.springframework.security.web.header.HeaderWriterFilter@313c3cb, org.springframework.security.web.authentication.logout.LogoutFilter@5f171392, com.example.ddmdemo.security.AuthTokenFilter@400d1c30, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@5946e540, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3bb186b, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@565bf1bb, org.springframework.security.web.session.SessionManagementFilter@7f289126, org.springframework.security.web.access.ExceptionTranslationFilter@2eb27091, org.springframework.security.web.access.intercept.AuthorizationFilter@75051d05]
+INFO o.s.b.w.e.t.TomcatWebServer : Tomcat started on port(s): 8080 (http) with context path ''
+INFO c.e.d.DdmdemoApplication : Started DdmdemoApplication in 9.87 seconds (process running for 10.85)
+INFO o.a.c.c.C.[.[.[/] : Initializing Spring DispatcherServlet 'dispatcherServlet'
+INFO o.s.w.s.DispatcherServlet : Initializing Servlet 'dispatcherServlet'
+INFO o.s.w.s.DispatcherServlet : Completed initialization in 3 ms
+INFO o.n.l.f.Nd4jBackend : Loaded [CpuBackend] backend
+INFO o.n.n.NativeOpsHolder : Number of threads used for linear algebra: 8
+WARN o.n.l.c.n.CpuNDArrayFactory : *********************************** CPU Feature Check Warning ***********************************
+WARN o.n.l.c.n.CpuNDArrayFactory : Warning: Initializing ND4J with Generic x86 binary on a CPU with AVX/AVX2 support
+WARN o.n.l.c.n.CpuNDArrayFactory : Using ND4J with AVX/AVX2 will improve performance. See deeplearning4j.org/cpu for more details
+WARN o.n.l.c.n.CpuNDArrayFactory : Or set environment variable ND4J_IGNORE_AVX=true to suppress this warning
+WARN o.n.l.c.n.CpuNDArrayFactory : *************************************************************************************************
+INFO o.n.n.Nd4jBlas : Number of threads used for OpenMP BLAS: 8
+INFO o.n.l.a.o.e.DefaultOpExecutioner : Backend used: [CPU]; OS: [Windows 10]
+INFO o.n.l.a.o.e.DefaultOpExecutioner : Cores: [8]; Memory: [1.8GB];
+INFO o.n.l.a.o.e.DefaultOpExecutioner : Blas vendor: [OPENBLAS]
+INFO c.e.d.s.i.IndexingServiceImpl : STATISTIC-LOG confirmAndIndex -> Malware: Emotet Trojan, Analyst: Jovana Stojanović, Location: Novi Sad
+INFO o.s.o.j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+INFO c.z.h.HikariDataSource : HikariPool-1 - Shutdown initiated...
+INFO c.z.h.HikariDataSource : HikariPool-1 - Shutdown completed.
+INFO c.e.d.DdmdemoApplication : Starting DdmdemoApplication using Java 17.0.12 with PID 11344 (C:\Users\Isidora\Desktop\mas\udd\udd projekat\target\classes started by Isidora in C:\Users\Isidora\Desktop\mas\udd\udd projekat)
+INFO c.e.d.DdmdemoApplication : No active profile set, falling back to 1 default profile: "default"
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 65 ms. Found 1 Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Reactive Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.ForensicReportRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.UserRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 21 ms. Found 0 Reactive Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.indexrepository.ForensicReportIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 2 JPA repository interfaces.
+INFO o.s.c.c.s.GenericScope : BeanFactory id=119bb7c5-f6a1-3f2b-b860-a6b271291fbb
+INFO o.s.b.w.e.t.TomcatWebServer : Tomcat initialized with port(s): 8080 (http)
+INFO o.a.c.c.StandardService : Starting service [Tomcat]
+INFO o.a.c.c.StandardEngine : Starting Servlet engine: [Apache Tomcat/10.1.15]
+INFO o.a.c.c.C.[.[.[/] : Initializing Spring embedded WebApplicationContext
+INFO o.s.b.w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2024 ms
+INFO o.h.j.i.u.LogHelper : HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO o.h.Version : HHH000412: Hibernate ORM core version 6.2.13.Final
+INFO o.h.c.Environment : HHH000406: Using bytecode reflection optimizer
+INFO o.s.o.j.p.SpringPersistenceUnitInfo : No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO c.z.h.HikariDataSource : HikariPool-1 - Starting...
+INFO c.z.h.p.HikariPool : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3cf4dec7
+INFO c.z.h.HikariDataSource : HikariPool-1 - Start completed.
+WARN o.h.o.deprecation : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+INFO o.h.e.t.j.p.i.JtaPlatformInitiator : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO o.s.o.j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+INFO a.d.p.e.PtEngine : PyTorch graph executor optimizer is enabled, this may impact your inference latency and throughput. See: https://docs.djl.ai/docs/development/inference_performance_optimization.html#graph-executor-optimization
+INFO a.d.p.e.PtEngine : Number of inter-op threads is 8
+INFO a.d.p.e.PtEngine : Number of intra-op threads is 8
+INFO a.d.u.Platform : Found matching platform from: jar:file:/C:/Users/Isidora/.m2/repository/ai/djl/huggingface/tokenizers/0.28.0/tokenizers-0.28.0.jar!/native/lib/tokenizers.properties
+WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+INFO o.s.b.a.w.s.WelcomePageHandlerMapping : Adding welcome page: class path resource [static/index.html]
+INFO o.s.s.w.DefaultSecurityFilterChain : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6d98e607, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@71ed3bc8, org.springframework.security.web.context.SecurityContextHolderFilter@3a4181ba, org.springframework.security.web.header.HeaderWriterFilter@67e255cf, org.springframework.security.web.authentication.logout.LogoutFilter@7227e3f1, com.example.ddmdemo.security.AuthTokenFilter@775a5a67, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4cc9d672, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@7fdf32a4, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2c6c6b7b, org.springframework.security.web.session.SessionManagementFilter@5ded2dfc, org.springframework.security.web.access.ExceptionTranslationFilter@46da7d39, org.springframework.security.web.access.intercept.AuthorizationFilter@246701d5]
+INFO o.s.b.w.e.t.TomcatWebServer : Tomcat started on port(s): 8080 (http) with context path ''
+INFO c.e.d.DdmdemoApplication : Started DdmdemoApplication in 14.415 seconds (process running for 25.941)
+INFO o.a.c.c.C.[.[.[/] : Initializing Spring DispatcherServlet 'dispatcherServlet'
+INFO o.s.w.s.DispatcherServlet : Initializing Servlet 'dispatcherServlet'
+INFO o.s.w.s.DispatcherServlet : Completed initialization in 1 ms
+INFO o.n.l.f.Nd4jBackend : Loaded [CpuBackend] backend
+INFO o.n.n.NativeOpsHolder : Number of threads used for linear algebra: 8
+WARN o.n.l.c.n.CpuNDArrayFactory : *********************************** CPU Feature Check Warning ***********************************
+WARN o.n.l.c.n.CpuNDArrayFactory : Warning: Initializing ND4J with Generic x86 binary on a CPU with AVX/AVX2 support
+WARN o.n.l.c.n.CpuNDArrayFactory : Using ND4J with AVX/AVX2 will improve performance. See deeplearning4j.org/cpu for more details
+WARN o.n.l.c.n.CpuNDArrayFactory : Or set environment variable ND4J_IGNORE_AVX=true to suppress this warning
+WARN o.n.l.c.n.CpuNDArrayFactory : *************************************************************************************************
+INFO o.n.n.Nd4jBlas : Number of threads used for OpenMP BLAS: 8
+INFO o.n.l.a.o.e.DefaultOpExecutioner : Backend used: [CPU]; OS: [Windows 10]
+INFO o.n.l.a.o.e.DefaultOpExecutioner : Cores: [8]; Memory: [1.8GB];
+INFO o.n.l.a.o.e.DefaultOpExecutioner : Blas vendor: [OPENBLAS]
+INFO c.e.d.s.i.IndexingServiceImpl : STATISTIC-LOG confirmAndIndex -> Malware: Emotet Trojan, Analyst: Jovana Stojanović, Location: Novi Sad
+INFO o.s.o.j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+INFO c.z.h.HikariDataSource : HikariPool-1 - Shutdown initiated...
+INFO c.z.h.HikariDataSource : HikariPool-1 - Shutdown completed.
+INFO c.e.d.DdmdemoApplication : Starting DdmdemoApplication using Java 17.0.12 with PID 20724 (C:\Users\Isidora\Desktop\mas\udd\udd projekat\target\classes started by Isidora in C:\Users\Isidora\Desktop\mas\udd\udd projekat)
+INFO c.e.d.DdmdemoApplication : No active profile set, falling back to 1 default profile: "default"
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 54 ms. Found 1 Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Reactive Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.ForensicReportRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.UserRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 0 Reactive Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.indexrepository.ForensicReportIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 2 JPA repository interfaces.
+INFO o.s.c.c.s.GenericScope : BeanFactory id=119bb7c5-f6a1-3f2b-b860-a6b271291fbb
+INFO o.s.b.w.e.t.TomcatWebServer : Tomcat initialized with port(s): 8080 (http)
+INFO o.a.c.c.StandardService : Starting service [Tomcat]
+INFO o.a.c.c.StandardEngine : Starting Servlet engine: [Apache Tomcat/10.1.15]
+INFO o.a.c.c.C.[.[.[/] : Initializing Spring embedded WebApplicationContext
+INFO o.s.b.w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1893 ms
+INFO o.h.j.i.u.LogHelper : HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO o.h.Version : HHH000412: Hibernate ORM core version 6.2.13.Final
+INFO o.h.c.Environment : HHH000406: Using bytecode reflection optimizer
+INFO o.s.o.j.p.SpringPersistenceUnitInfo : No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO c.z.h.HikariDataSource : HikariPool-1 - Starting...
+INFO c.z.h.p.HikariPool : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@1f179f51
+INFO c.z.h.HikariDataSource : HikariPool-1 - Start completed.
+WARN o.h.o.deprecation : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+INFO o.h.e.t.j.p.i.JtaPlatformInitiator : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO o.s.o.j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+INFO a.d.p.e.PtEngine : PyTorch graph executor optimizer is enabled, this may impact your inference latency and throughput. See: https://docs.djl.ai/docs/development/inference_performance_optimization.html#graph-executor-optimization
+INFO a.d.p.e.PtEngine : Number of inter-op threads is 8
+INFO a.d.p.e.PtEngine : Number of intra-op threads is 8
+INFO a.d.u.Platform : Found matching platform from: jar:file:/C:/Users/Isidora/.m2/repository/ai/djl/huggingface/tokenizers/0.28.0/tokenizers-0.28.0.jar!/native/lib/tokenizers.properties
+WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+INFO o.s.b.a.w.s.WelcomePageHandlerMapping : Adding welcome page: class path resource [static/index.html]
+INFO o.s.s.w.DefaultSecurityFilterChain : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@6018a6a2, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@3ae5cbb9, org.springframework.security.web.context.SecurityContextHolderFilter@227ae4e4, org.springframework.security.web.header.HeaderWriterFilter@46aa5294, org.springframework.security.web.authentication.logout.LogoutFilter@6c65c6f0, com.example.ddmdemo.security.AuthTokenFilter@2bee1c13, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@77fd5501, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@23bf19c9, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@1f15d346, org.springframework.security.web.session.SessionManagementFilter@4ff233f9, org.springframework.security.web.access.ExceptionTranslationFilter@7ebf5bf, org.springframework.security.web.access.intercept.AuthorizationFilter@7315264e]
+INFO o.s.b.w.e.t.TomcatWebServer : Tomcat started on port(s): 8080 (http) with context path ''
+INFO c.e.d.DdmdemoApplication : Started DdmdemoApplication in 10.535 seconds (process running for 11.778)
+INFO o.s.o.j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+INFO c.z.h.HikariDataSource : HikariPool-1 - Shutdown initiated...
+INFO c.z.h.HikariDataSource : HikariPool-1 - Shutdown completed.
+INFO c.e.d.DdmdemoApplication : Starting DdmdemoApplication using Java 17.0.12 with PID 6356 (C:\Users\Isidora\Desktop\mas\udd\udd projekat\target\classes started by Isidora in C:\Users\Isidora\Desktop\mas\udd\udd projekat)
+INFO c.e.d.DdmdemoApplication : No active profile set, falling back to 1 default profile: "default"
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 53 ms. Found 1 Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Reactive Elasticsearch repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.ForensicReportRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data Reactive Elasticsearch - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.repository.UserRepository; If you want this repository to be a Reactive Elasticsearch repository, consider annotating your entities with one of these annotations: org.springframework.data.elasticsearch.annotations.Document (preferred), or consider extending one of the following types with your repository: org.springframework.data.elasticsearch.repository.ReactiveElasticsearchRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 25 ms. Found 0 Reactive Elasticsearch repository interfaces.
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+INFO o.s.d.r.c.RepositoryConfigurationExtensionSupport : Spring Data JPA - Could not safely identify store assignment for repository candidate interface com.example.ddmdemo.indexrepository.ForensicReportIndexRepository; If you want this repository to be a JPA repository, consider annotating your entities with one of these annotations: jakarta.persistence.Entity, jakarta.persistence.MappedSuperclass (preferred), or consider extending one of the following types with your repository: org.springframework.data.jpa.repository.JpaRepository
+INFO o.s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 2 JPA repository interfaces.
+INFO o.s.c.c.s.GenericScope : BeanFactory id=82853ef1-2d58-34c6-9a4e-d784237a1a95
+INFO o.s.b.w.e.t.TomcatWebServer : Tomcat initialized with port(s): 8080 (http)
+INFO o.a.c.c.StandardService : Starting service [Tomcat]
+INFO o.a.c.c.StandardEngine : Starting Servlet engine: [Apache Tomcat/10.1.15]
+INFO o.a.c.c.C.[.[.[/] : Initializing Spring embedded WebApplicationContext
+INFO o.s.b.w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1856 ms
+INFO o.h.j.i.u.LogHelper : HHH000204: Processing PersistenceUnitInfo [name: default]
+INFO o.h.Version : HHH000412: Hibernate ORM core version 6.2.13.Final
+INFO o.h.c.Environment : HHH000406: Using bytecode reflection optimizer
+INFO o.s.o.j.p.SpringPersistenceUnitInfo : No LoadTimeWeaver setup: ignoring JPA class transformer
+INFO c.z.h.HikariDataSource : HikariPool-1 - Starting...
+INFO c.z.h.p.HikariPool : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@113eed88
+INFO c.z.h.HikariDataSource : HikariPool-1 - Start completed.
+WARN o.h.o.deprecation : HHH90000025: PostgreSQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+INFO o.h.e.t.j.p.i.JtaPlatformInitiator : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+INFO o.s.o.j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+INFO a.d.p.e.PtEngine : PyTorch graph executor optimizer is enabled, this may impact your inference latency and throughput. See: https://docs.djl.ai/docs/development/inference_performance_optimization.html#graph-executor-optimization
+INFO a.d.p.e.PtEngine : Number of inter-op threads is 8
+INFO a.d.p.e.PtEngine : Number of intra-op threads is 8
+INFO a.d.u.Platform : Found matching platform from: jar:file:/C:/Users/Isidora/.m2/repository/ai/djl/huggingface/tokenizers/0.28.0/tokenizers-0.28.0.jar!/native/lib/tokenizers.properties
+WARN o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+INFO o.s.b.a.w.s.WelcomePageHandlerMapping : Adding welcome page: class path resource [static/index.html]
+INFO o.s.s.w.DefaultSecurityFilterChain : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@11eb8842, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4ed7db72, org.springframework.security.web.context.SecurityContextHolderFilter@27558dee, org.springframework.security.web.header.HeaderWriterFilter@52d68eb9, org.springframework.security.web.authentication.logout.LogoutFilter@6e6ec9c, com.example.ddmdemo.security.AuthTokenFilter@346e5cc, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@41c05747, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@ba90170, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@7018636a, org.springframework.security.web.session.SessionManagementFilter@5702232d, org.springframework.security.web.access.ExceptionTranslationFilter@2bdf6c7c, org.springframework.security.web.access.intercept.AuthorizationFilter@6db64abf]
+INFO o.s.b.w.e.t.TomcatWebServer : Tomcat started on port(s): 8080 (http) with context path ''
+INFO c.e.d.DdmdemoApplication : Started DdmdemoApplication in 8.806 seconds (process running for 9.702)
+INFO o.a.c.c.C.[.[.[/] : Initializing Spring DispatcherServlet 'dispatcherServlet'
+INFO o.s.w.s.DispatcherServlet : Initializing Servlet 'dispatcherServlet'
+INFO o.s.w.s.DispatcherServlet : Completed initialization in 1 ms
+INFO o.n.l.f.Nd4jBackend : Loaded [CpuBackend] backend
+INFO o.n.n.NativeOpsHolder : Number of threads used for linear algebra: 8
+WARN o.n.l.c.n.CpuNDArrayFactory : *********************************** CPU Feature Check Warning ***********************************
+WARN o.n.l.c.n.CpuNDArrayFactory : Warning: Initializing ND4J with Generic x86 binary on a CPU with AVX/AVX2 support
+WARN o.n.l.c.n.CpuNDArrayFactory : Using ND4J with AVX/AVX2 will improve performance. See deeplearning4j.org/cpu for more details
+WARN o.n.l.c.n.CpuNDArrayFactory : Or set environment variable ND4J_IGNORE_AVX=true to suppress this warning
+WARN o.n.l.c.n.CpuNDArrayFactory : *************************************************************************************************
+INFO o.n.n.Nd4jBlas : Number of threads used for OpenMP BLAS: 8
+INFO o.n.l.a.o.e.DefaultOpExecutioner : Backend used: [CPU]; OS: [Windows 10]
+INFO o.n.l.a.o.e.DefaultOpExecutioner : Cores: [8]; Memory: [1.8GB];
+INFO o.n.l.a.o.e.DefaultOpExecutioner : Blas vendor: [OPENBLAS]
+INFO c.e.d.s.i.IndexingServiceImpl : STATISTIC-LOG confirmAndIndex -> Malware: LockBit 3.0, Analyst: Marko Jovanović, Location: Beograd
+INFO o.s.o.j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+INFO c.z.h.HikariDataSource : HikariPool-1 - Shutdown initiated...
+INFO c.z.h.HikariDataSource : HikariPool-1 - Shutdown completed.
